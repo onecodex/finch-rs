@@ -148,7 +148,7 @@ fn run() -> Result<()> {
             let multisketch = parse_mash_files(matches)?;
 
             for sketch in multisketch {
-                print!("{}", &sketch.name);
+                print!("{}", sketch.name);
                 println!(" (from {}bp)", sketch.seq_length);
                 let kmers = &sketch.hashes;
                 if let Ok(c) = cardinality(kmers) {
