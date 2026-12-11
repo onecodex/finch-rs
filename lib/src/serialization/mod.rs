@@ -199,7 +199,7 @@ pub fn read_finch_file(file: &mut dyn BufRead) -> FinchResult<Vec<Sketch>> {
             i => Some(i),
         };
         let high_abun_filter = match cap_filter_params.get_high_abun_filter() {
-            ::std::u32::MAX => None,
+            u32::MAX => None,
             i => Some(i),
         };
         let filter_params = FilterParams {
